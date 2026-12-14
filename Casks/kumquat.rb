@@ -1,6 +1,6 @@
 cask "kumquat" do
-  version "0.1.1"
-  sha256 "7328d171f819b88a0121a1f27d0aa95dd4a8cb48f222fb58e9050976272c5cda"
+  version "0.1.2"
+  sha256 "4cdc91c9e4775fea125ccede4c2a41192d79dc268003a28c99a48875955f7ee1"
 
   url "https://github.com/synthentica/kumquat/releases/download/v#{version}/Kumquat.zip"
   name "Kumquat"
